@@ -531,6 +531,7 @@ svg {
 .hero-highlight {
   position: relative;
   display: inline-block;
+  max-width: 100%;
   color: var(--aqua-blue);
   z-index: 1;
 }
@@ -1623,10 +1624,16 @@ svg {
   margin-bottom: 0.18rem;
 }
 
+.contact-row > div {
+  min-width: 0;
+  flex: 1;
+}
+
 .contact-row > div > span,
 .contact-row a {
   font-size: 0.92rem;
   color: var(--ink);
+  overflow-wrap: anywhere;
 }
 
 .contact-row a:hover {
@@ -2252,9 +2259,17 @@ svg {
   padding-bottom: 2.8rem;
 }
 
-.service-hero .breadcrumb {
-  justify-content: flex-start;
-  margin-bottom: 1rem;
+.service-hero__content,
+.service-hero__visual,
+.hero__content,
+.hero__visual,
+.about__media,
+.about__content,
+.preventive-card__content,
+.preventive-card__visual,
+.contact-info,
+.booking-card {
+  min-width: 0;
 }
 
 .service-hero__title {
@@ -2350,6 +2365,12 @@ svg {
   gap: 0.9rem;
   padding: 1.2rem 1.35rem;
   border-right: 1px solid var(--border);
+  min-width: 0;
+}
+
+.service-highlight-item > div {
+  min-width: 0;
+  flex: 1;
 }
 
 .service-highlight-item:last-child {
@@ -2372,41 +2393,9 @@ svg {
 }
 
 /* Complete Test Directory */
-.svc-filters {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 0.6rem;
-  margin-bottom: 2.2rem;
-}
-
-.svc-filter {
-  border: 1px solid var(--border);
-  background: var(--white);
-  color: var(--royal-deep);
-  padding: 0.56rem 1.15rem;
-  border-radius: 999px;
-  font-family: "Plus Jakarta Sans", sans-serif;
-  font-size: 0.84rem;
-  font-weight: 700;
-  cursor: pointer;
-  transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.2s var(--ease);
-}
-
-.svc-filter:hover {
-  border-color: var(--aqua-blue);
-  background: var(--aqua-soft);
-}
-
-.svc-filter.is-active {
-  background: var(--royal-blue);
-  border-color: var(--royal-blue);
-  color: var(--white);
-}
-
 .test-cards-grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1.5rem;
 }
 
@@ -2419,6 +2408,8 @@ svg {
   display: flex;
   flex-direction: column;
   gap: 1.15rem;
+  min-width: 0;
+  width: 100%;
   box-shadow: var(--shadow-sm);
   transition: transform 0.28s var(--ease), box-shadow 0.28s ease, border-color 0.25s ease;
 }
@@ -2450,14 +2441,22 @@ svg {
   display: flex;
   align-items: flex-start;
   justify-content: space-between;
-  gap: 1rem;
+  flex-wrap: wrap;
+  gap: 0.75rem 1rem;
+  min-width: 0;
 }
 
 .test-card__title-group {
   display: flex;
   align-items: center;
   gap: 0.85rem;
+  flex: 1 1 220px;
   min-width: 0;
+}
+
+.test-card__title-group > div {
+  min-width: 0;
+  flex: 1;
 }
 
 .test-card__icon {
@@ -2488,6 +2487,7 @@ svg {
 .test-card__title-group h3 {
   font-size: 1.24rem;
   margin: 0;
+  overflow-wrap: break-word;
 }
 
 .test-duration {
@@ -2515,6 +2515,7 @@ svg {
   font-size: 0.92rem;
   color: var(--muted);
   line-height: 1.6;
+  overflow-wrap: break-word;
 }
 
 .test-card__indications {
@@ -2560,6 +2561,13 @@ svg {
   color: var(--muted);
   line-height: 1.48;
   margin-top: auto;
+  min-width: 0;
+}
+
+.test-card__prep > div {
+  min-width: 0;
+  flex: 1;
+  overflow-wrap: break-word;
 }
 
 .test-card__prep svg {
@@ -2595,6 +2603,14 @@ svg {
   grid-template-columns: 0.96fr 1.04fr;
   gap: 3.5rem;
   align-items: center;
+}
+
+.wing-media-stack,
+.wing-steps-wrap,
+.faq-aside-card,
+.faq-list,
+.faq-item {
+  min-width: 0;
 }
 
 .wing-media-stack {
@@ -2651,6 +2667,12 @@ svg {
   border: 2px solid var(--white);
   box-shadow: var(--shadow-sm);
   flex-shrink: 0;
+}
+
+.specialist-mini-card > div,
+.visit-step-card > div {
+  min-width: 0;
+  flex: 1;
 }
 
 .specialist-mini-card__eyebrow {
@@ -2806,6 +2828,12 @@ svg {
   color: var(--royal-deep);
 }
 
+.faq-trigger span {
+  min-width: 0;
+  flex: 1;
+  overflow-wrap: break-word;
+}
+
 .faq-trigger svg {
   width: 18px;
   height: 18px;
@@ -2831,7 +2859,7 @@ svg {
 /* Explore Other Wings */
 .wings-nav-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1.35rem;
 }
 
@@ -2843,6 +2871,7 @@ svg {
   display: flex;
   flex-direction: column;
   gap: 0.8rem;
+  min-width: 0;
   box-shadow: var(--shadow-sm);
   transition: transform 0.28s var(--ease), box-shadow 0.28s ease, border-color 0.25s ease;
 }
@@ -3143,7 +3172,7 @@ svg {
   .service-hero__grid,
   .wing-showcase__grid,
   .faq-layout {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 2.5rem;
   }
 
@@ -3151,11 +3180,11 @@ svg {
   .team-grid,
   .gallery-grid,
   .test-cards-grid {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .wings-nav-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .hero__grid,
@@ -3165,7 +3194,7 @@ svg {
 
   .dept-h-card,
   .why-layout {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .dept-h-card__media {
@@ -3175,13 +3204,13 @@ svg {
 
   .reviews-grid,
   .mv-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .hero-dock,
   .service-highlights,
   .footer-grid {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .footer-col--map {
@@ -3338,6 +3367,10 @@ svg {
     gap: 1rem;
     margin-bottom: 1.8rem;
   }
+
+  .test-cards-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }
 
 @media (max-width: 640px) {
@@ -3449,11 +3482,25 @@ svg {
   .about-metrics-bar,
   .form-row,
   .footer-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .service-hero {
     padding: 2rem 0 0;
+  }
+
+  .service-hero__title {
+    font-size: clamp(1.75rem, 6.8vw, 2.35rem);
+  }
+
+  .service-jump-pills {
+    gap: 0.42rem;
+    margin-bottom: 1.35rem;
+  }
+
+  .jump-pill {
+    font-size: 0.75rem;
+    padding: 0.34rem 0.75rem;
   }
 
   .service-highlights-wrap {
@@ -3474,10 +3521,61 @@ svg {
     border-bottom: 0;
   }
 
+  .test-cards-grid {
+    gap: 1.15rem;
+  }
+
   .test-card,
-  .faq-aside-card {
-    padding: 1.35rem;
+  .faq-aside-card,
+  .wing-link-card {
+    padding: 1.3rem;
     border-radius: 18px;
+  }
+
+  .test-card__top {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.65rem;
+  }
+
+  .test-card__title-group {
+    flex: 1 1 auto;
+    width: 100%;
+  }
+
+  .test-card__icon {
+    width: 40px;
+    height: 40px;
+  }
+
+  .test-card__title-group h3 {
+    font-size: 1.08rem;
+    line-height: 1.28;
+  }
+
+  .test-card__prep {
+    padding: 0.72rem 0.85rem;
+    font-size: 0.81rem;
+  }
+
+  .test-card__footer {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.65rem;
+  }
+
+  .test-card__footer .btn {
+    width: 100%;
+  }
+
+  .faq-trigger {
+    padding: 1rem 1.05rem;
+    font-size: 0.92rem;
+  }
+
+  .faq-panel {
+    padding: 0 1.05rem 1.05rem;
+    font-size: 0.86rem;
   }
 
   .specialist-mini-card {

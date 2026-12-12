@@ -379,22 +379,8 @@ document.addEventListener("DOMContentLoaded", () => {
     if (e.key === "Escape") closeLightbox();
   });
 
-  // 10. Service Pages: Category Filter, Test Jump Highlight & FAQ Accordion
-  const svcFilters = document.querySelectorAll("[data-svc-filter]");
+  // 10. Service Pages: Test Jump Highlight & FAQ Accordion
   const testCards = document.querySelectorAll(".test-card");
-
-  const applySvcFilter = (cat) => {
-    svcFilters.forEach((b) => b.classList.toggle("is-active", b.dataset.svcFilter === cat));
-    testCards.forEach((card) => {
-      card.hidden = cat !== "all" && card.dataset.svcCat !== cat;
-    });
-  };
-
-  svcFilters.forEach((btn) => {
-    btn.addEventListener("click", () => {
-      applySvcFilter(btn.dataset.svcFilter || "all");
-    });
-  });
 
   document.querySelectorAll("[data-jump-test]").forEach((pill) => {
     pill.addEventListener("click", (e) => {
@@ -402,7 +388,6 @@ document.addEventListener("DOMContentLoaded", () => {
       const targetCard = targetId ? document.getElementById(targetId) : null;
       if (!targetCard) return;
       e.preventDefault();
-      if (targetCard.hidden && svcFilters.length) applySvcFilter("all");
       testCards.forEach((c) => c.classList.remove("is-highlighted"));
       targetCard.scrollIntoView({ behavior: "smooth", block: "center" });
       targetCard.classList.add("is-highlighted");
