@@ -86,7 +86,12 @@ document.addEventListener("DOMContentLoaded", () => {
     if (visitTypeSelect && isHome) {
       visitTypeSelect.value = "Home Sample Collection";
     }
-    document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" });
+    const bookingTarget =
+      document.getElementById("contact") ||
+      document.getElementById("booking-desk") ||
+      document.getElementById("service-booking") ||
+      appointmentForm;
+    bookingTarget?.scrollIntoView({ behavior: "smooth" });
     setTimeout(() => patientNameInput?.focus({ preventScroll: true }), 460);
   };
 
@@ -374,7 +379,63 @@ document.addEventListener("DOMContentLoaded", () => {
     if (e.key === "Escape") closeLightbox();
   });
 
-  // 10. Footer Year
+  // 10. Service Pages: Category Filter, Test Jump Highlight & FAQ Accordion
+  const svcFilters = document.querySelectorAll("[data-svc-filter]");
+  const testCards = document.querySelectorAll(".test-card");
+
+  const applySvcFilter = (cat) => {
+    svcFilters.forEach((b) => b.classList.toggle("is-active", b.dataset.svcFilter === cat));
+    testCards.forEach((card) => {
+      card.hidden = cat !== "all" && card.dataset.svcCat !== cat;
+    });
+  };
+
+  svcFilters.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      applySvcFilter(btn.dataset.svcFilter || "all");
+    });
+  });
+
+  document.querySelectorAll("[data-jump-test]").forEach((pill) => {
+    pill.addEventListener("click", (e) => {
+      const targetId = pill.dataset.jumpTest;
+      const targetCard = targetId ? document.getElementById(targetId) : null;
+      if (!targetCard) return;
+      e.preventDefault();
+      if (targetCard.hidden && svcFilters.length) applySvcFilter("all");
+      testCards.forEach((c) => c.classList.remove("is-highlighted"));
+      targetCard.scrollIntoView({ behavior: "smooth", block: "center" });
+      targetCard.classList.add("is-highlighted");
+      setTimeout(() => targetCard.classList.remove("is-highlighted"), 1800);
+    });
+  });
+
+  document.querySelectorAll(".faq-trigger").forEach((trigger) => {
+    trigger.addEventListener("click", () => {
+      const item = trigger.closest(".faq-item");
+      const panelId = trigger.getAttribute("aria-controls");
+      const panel = panelId ? document.getElementById(panelId) : item?.querySelector(".faq-panel");
+      if (!item || !panel) return;
+
+      const isOpen = item.classList.toggle("is-open");
+      trigger.setAttribute("aria-expanded", String(isOpen));
+      panel.hidden = !isOpen;
+    });
+  });
+
+  // Pre-select service via URL query param (?service=...)
+  const urlService = new URLSearchParams(window.location.search).get("service");
+  if (urlService && serviceSelect) {
+    const match = Array.from(serviceSelect.options).find(
+      (opt) => opt.value.toLowerCase().includes(urlService.toLowerCase())
+    );
+    if (match) serviceSelect.value = match.value;
+    if (visitTypeSelect && urlService.toLowerCase().includes("home")) {
+      visitTypeSelect.value = "Home Sample Collection";
+    }
+  }
+
+  // 11. Footer Year
   const yearEl = document.getElementById("currentYear");
   if (yearEl) yearEl.textContent = String(new Date().getFullYear());
 });
