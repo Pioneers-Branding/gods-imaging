@@ -140,6 +140,14 @@ document.addEventListener("DOMContentLoaded", () => {
     { name: "EEG", dept: "Neurology", deptKey: "neurology", booking: "EEG (Neurology)" },
     { name: "EMG", dept: "Neurology", deptKey: "neurology", booking: "EMG (Neurology)" },
     { name: "Sleep Study", dept: "Neurology", deptKey: "neurology", booking: "Sleep Study (Neurology)" },
+    { name: "CBC (Complete Blood Count)", dept: "Pathology", deptKey: "pathology", booking: "CBC (Pathology)" },
+    { name: "Diabetes Panel (Blood Sugar, HbA1c)", dept: "Pathology", deptKey: "pathology", booking: "Diabetes Panel (Pathology)" },
+    { name: "Thyroid Profile (T3, T4, TSH)", dept: "Pathology", deptKey: "pathology", booking: "Thyroid Profile (Pathology)" },
+    { name: "Lipid Profile (Cholesterol)", dept: "Pathology", deptKey: "pathology", booking: "Lipid Profile (Pathology)" },
+    { name: "LFT (Liver Function Test)", dept: "Pathology", deptKey: "pathology", booking: "LFT (Pathology)" },
+    { name: "KFT (Kidney Function Test)", dept: "Pathology", deptKey: "pathology", booking: "KFT (Pathology)" },
+    { name: "Vitamin D & B12", dept: "Pathology", deptKey: "pathology", booking: "Vitamin D & B12 (Pathology)" },
+    { name: "Urine & Stool Routine", dept: "Pathology", deptKey: "pathology", booking: "Urine & Stool Routine (Pathology)" },
     { name: "Preventive Health Check-ups", dept: "Medanta Labs", deptKey: null, booking: "Home Sample Collection / Health Check-up" },
     { name: "Home Sample Collection", dept: "Preventive Care", deptKey: null, booking: "Home Sample Collection / Health Check-up" }
   ];
@@ -332,7 +340,7 @@ document.addEventListener("DOMContentLoaded", () => {
       return;
     }
 
-    formFeedback.textContent = `Thank you, ${name}! Your appointment request for ${service} (${visitType}) is ready. Call +91 93113 44414 for instant confirmation.`;
+    formFeedback.textContent = `Thank you, ${name}! Your appointment request for ${service} (${visitType}) is ready. Call +91 93113 44414 / +91 93113 44419 for instant confirmation.`;
     formFeedback.className = "form-feedback is-success";
     appointmentForm.reset();
   });

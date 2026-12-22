@@ -341,6 +341,7 @@ svg {
 .dropdown-icon--blue { background: #e8effc; color: var(--royal-blue); }
 .dropdown-icon--aqua { background: var(--aqua-soft); color: var(--aqua-blue); }
 .dropdown-icon--gold { background: var(--logo-gold-soft); color: #9a6d00; }
+.dropdown-icon--royal { background: var(--royal-blue); color: var(--white); }
 
 .dropdown-card strong {
   display: block;
@@ -1116,6 +1117,7 @@ svg {
 
 .dept-h-card__pill--aqua { color: var(--aqua-blue); }
 .dept-h-card__pill--gold { color: #9a6d00; }
+.dept-h-card__pill--royal { color: var(--royal-blue); }
 
 .dept-h-card__body {
   padding: 2rem 2.2rem;
