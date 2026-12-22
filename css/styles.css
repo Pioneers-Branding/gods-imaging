@@ -3777,3 +3777,329 @@ a.jump-pill {
   background: var(--white);
   box-shadow: var(--shadow-sm);
 }
+
+/* ==========================================================================
+   4b. INTERNATIONAL PATIENTS & MEDICAL VISA GUIDANCE (homepage)
+   ========================================================================== */
+.intl-patients__grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+.intl-steps {
+  display: grid;
+  gap: 0.9rem;
+  margin-bottom: 1.8rem;
+}
+
+.intl-step {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  padding: 1rem 1.15rem;
+  border-radius: 14px;
+  background: var(--ice-bg);
+  border: 1px solid var(--border);
+}
+
+.intl-step__num {
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  border-radius: 11px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--royal-blue);
+  color: var(--logo-gold);
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-weight: 800;
+  font-size: 0.9rem;
+}
+
+.intl-step strong {
+  display: block;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 0.96rem;
+  color: var(--royal-deep);
+  margin-bottom: 0.15rem;
+}
+
+.intl-step p {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.intl-patients__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+}
+
+.intl-note {
+  margin: 1.2rem 0 0;
+  font-size: 0.78rem;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+/* Illustrative visa visuals */
+.intl-patients__visual {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.intl-visa-art {
+  position: relative;
+  min-height: 330px;
+  border-radius: 24px;
+  background:
+    radial-gradient(circle at 18% 22%, rgba(255, 208, 0, 0.18), transparent 45%),
+    linear-gradient(135deg, var(--aqua-soft), var(--ice-bg));
+  border: 1px solid var(--border);
+  overflow: hidden;
+}
+
+.intl-passport {
+  position: absolute;
+  left: 7%;
+  top: 12%;
+  width: 34%;
+  max-width: 150px;
+  transform: rotate(-8deg);
+  filter: drop-shadow(0 18px 30px rgba(27, 47, 102, 0.28));
+}
+
+.intl-passport__svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.intl-visa-card {
+  position: absolute;
+  right: 6%;
+  top: 9%;
+  width: 60%;
+  max-width: 290px;
+  background: var(--white);
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-lg);
+  padding: 0.95rem 1rem 0.85rem;
+  transform: rotate(3deg);
+}
+
+.intl-visa-card__head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  border-bottom: 2px solid var(--logo-gold);
+  padding-bottom: 0.45rem;
+  margin-bottom: 0.7rem;
+}
+
+.intl-visa-card__head span {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-weight: 800;
+  font-size: 1.05rem;
+  color: var(--royal-deep);
+  letter-spacing: 0.06em;
+}
+
+.intl-visa-card__head small {
+  font-size: 0.66rem;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.intl-visa-card__body {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.intl-visa-card__photo {
+  width: 56px;
+  height: 68px;
+  flex-shrink: 0;
+  border-radius: 8px;
+  background: var(--ice-bg);
+  border: 1px dashed #c3d2ea;
+  color: #9aaecf;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.intl-visa-card__photo svg {
+  width: 34px;
+  height: 34px;
+}
+
+.intl-visa-card__fields {
+  display: grid;
+  gap: 0.28rem;
+  min-width: 0;
+}
+
+.intl-visa-card__fields span {
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.25;
+}
+
+.intl-visa-card__fields em {
+  display: block;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 0.6rem;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.intl-visa-card__mrz {
+  margin-top: 0.75rem;
+  font-family: "Courier New", monospace;
+  font-size: 0.62rem;
+  color: #8a9bbb;
+  letter-spacing: 0.06em;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.intl-visa-stamp {
+  position: absolute;
+  right: -10px;
+  bottom: -22px;
+  padding: 0.35rem 0.7rem;
+  border: 3px double #16a34a;
+  border-radius: 10px;
+  color: #16a34a;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-weight: 800;
+  font-size: 0.85rem;
+  letter-spacing: 0.12em;
+  text-align: center;
+  line-height: 1.1;
+  background: rgba(255, 255, 255, 0.85);
+  transform: rotate(-14deg);
+}
+
+.intl-visa-stamp small {
+  font-size: 0.55rem;
+  letter-spacing: 0.1em;
+}
+
+.intl-boarding {
+  position: absolute;
+  left: 8%;
+  bottom: 8%;
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 0.7rem 1rem;
+  border-radius: 14px;
+  background: var(--royal-blue);
+  color: var(--white);
+  box-shadow: var(--shadow-md);
+}
+
+.intl-boarding svg {
+  width: 26px;
+  height: 26px;
+  color: var(--logo-gold);
+  flex-shrink: 0;
+}
+
+.intl-boarding strong {
+  display: block;
+  font-size: 0.62rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.intl-boarding span {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-weight: 700;
+  font-size: 0.88rem;
+}
+
+.intl-docs-card {
+  padding: 1.3rem 1.4rem;
+  border-radius: 18px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-sm);
+}
+
+.intl-docs-card h3 {
+  font-size: 1rem;
+  margin: 0 0 0.75rem;
+  color: var(--royal-deep);
+}
+
+.intl-docs-card ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.intl-docs-card li {
+  position: relative;
+  padding-left: 1.6rem;
+  font-size: 0.86rem;
+  color: var(--muted);
+}
+
+.intl-docs-card li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.22rem;
+  width: 1rem;
+  height: 1rem;
+  border-radius: 50%;
+  background: var(--aqua-soft) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232563eb' stroke-width='3'%3E%3Cpolyline points='20 6 9 17 4 12'/%3E%3C/svg%3E") center / 0.62rem no-repeat;
+}
+
+@media (max-width: 1024px) {
+  .intl-patients__grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .intl-visa-art {
+    min-height: 290px;
+  }
+
+  .intl-passport {
+    width: 38%;
+    left: 4%;
+  }
+
+  .intl-visa-card {
+    width: 66%;
+    right: 3%;
+  }
+
+  .intl-boarding {
+    left: 5%;
+    bottom: 6%;
+  }
+
+  .intl-patients__actions .btn {
+    width: 100%;
+    justify-content: center;
+  }
+}
