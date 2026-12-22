@@ -2490,6 +2490,14 @@ svg {
   overflow-wrap: break-word;
 }
 
+.test-card__sub {
+  display: block;
+  margin-top: 0.2rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--text-muted, #5b6b85);
+}
+
 .test-duration {
   display: inline-flex;
   align-items: center;

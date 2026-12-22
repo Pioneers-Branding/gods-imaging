@@ -131,7 +131,7 @@ document.addEventListener("DOMContentLoaded", () => {
     { name: "ECG", dept: "Cardiology", deptKey: "cardiology", booking: "ECG (Cardiology)" },
     { name: "2D ECHO", dept: "Cardiology", deptKey: "cardiology", booking: "ECHO (Cardiology)" },
     { name: "Stress ECHO", dept: "Cardiology", deptKey: "cardiology", booking: "Stress ECHO (Cardiology)" },
-    { name: "TMT (Treadmill Test)", dept: "Cardiology", deptKey: "cardiology", booking: "TMT (Cardiology)" },
+    { name: "TMT (Treadmill Test) – Coronary Artery Blockage Test", dept: "Cardiology", deptKey: "cardiology", booking: "TMT (Cardiology)" },
     { name: "DSE", dept: "Cardiology", deptKey: "cardiology", booking: "DSE (Cardiology)" },
     { name: "Holter Monitoring", dept: "Cardiology", deptKey: "cardiology", booking: "Holter Monitoring (Cardiology)" },
     { name: "ABP Monitoring", dept: "Cardiology", deptKey: "cardiology", booking: "ABP Monitoring (Cardiology)" },

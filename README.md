@@ -4,7 +4,7 @@
 > **Benchmark Inspiration:** [ganeshdiagnostic.com](https://www.ganeshdiagnostic.com/)  
 > **Clinic Identity:** God's Abode Imaging Healthcare (*In Association with Medanta Labs*)  
 > **Address:** Oodles Skywalk, Unit no F192,193,194,196, 1st Floor, The Commercial Complex, Sector 83, Gurugram, Haryana 122004  
-> **Helpline:** `+91 93113 44414` | `godsabodeimaging@gmail.com`
+> **Helpline:** `+91 93113 44414` | `godsabodeimaging@gmail.com` / `tulip.suds@gmail.com`
 
 ---
 
