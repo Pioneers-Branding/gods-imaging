@@ -36,7 +36,7 @@
             <circle cx="12" cy="12" r="10" />
             <polyline points="12 6 12 12 16 14" />
           </svg>
-          Mon – Sat: 9:00 AM – 5:00 PM
+          Mon – Sun: 9:00 AM – 5:00 PM
         </span>
       </div>
       <div class="top-bar__right">
@@ -154,9 +154,9 @@
           </h1>
 
           <p class="hero__subtitle">
-            Accurate <strong>Radiology</strong>, <strong>Non-Invasive Cardiology</strong>, and
-            <strong>Neurology</strong> testing alongside <strong>Preventive Health Check-ups</strong>
-            and doorstep <strong>Home Sample Collection</strong>.
+            Accurate <strong><a href="radiology.html" class="text-link">Radiology</a></strong>, <strong><a href="cardiology.html" class="text-link">Non-Invasive Cardiology</a></strong>, and
+            <strong><a href="neurology.html" class="text-link">Neurology</a></strong> testing alongside <strong><a href="#preventive" class="text-link">Preventive Health Check-ups</a></strong>
+            and doorstep <strong><a href="#preventive" class="text-link">Home Sample Collection</a></strong>.
           </p>
 
           <!-- Search Finder -->
@@ -221,7 +221,7 @@
       <!-- Anchored Hero Bottom Clinical Dock -->
       <div class="container hero-dock-wrap gs-hero">
         <div class="hero-dock">
-          <a href="#services" class="dock-item" data-open-dept="radiology">
+          <a href="#dept-radiology" class="dock-item" data-open-dept="radiology">
             <span class="dock-icon dock-icon--blue">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                 <rect x="3" y="3" width="18" height="18" rx="4" />
@@ -234,7 +234,7 @@
             </div>
           </a>
 
-          <a href="#services" class="dock-item" data-open-dept="cardiology">
+          <a href="#dept-cardiology" class="dock-item" data-open-dept="cardiology">
             <span class="dock-icon dock-icon--aqua">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                 <path
@@ -247,7 +247,7 @@
             </div>
           </a>
 
-          <a href="#services" class="dock-item" data-open-dept="neurology">
+          <a href="#dept-neurology" class="dock-item" data-open-dept="neurology">
             <span class="dock-icon dock-icon--gold">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                 <polyline points="22 12 18 12 15 21 9 3 6 12 2 12" />
@@ -268,7 +268,7 @@
             </span>
             <div>
               <strong>Home Sample Collection</strong>
-              <span>Preventive Health Check-ups &amp; Lab Tests</span>
+              <span>Health Check-ups, Lab Tests &amp; Kids up to Age 3</span>
             </div>
           </a>
         </div>
@@ -292,7 +292,7 @@
                 <span>In Association with Medanta Labs</span>
               </div>
             </div>
-            <span class="about-strip__pill">Sector 83 &bull; Mon–Sat</span>
+            <span class="about-strip__pill">Sector 83 &bull; Mon–Sun</span>
           </div>
         </div>
 
@@ -316,7 +316,7 @@
               </span>
               <div>
                 <strong>Three Specialized Wings Under One Roof</strong>
-                <span>Dedicated Radiology, Non-Invasive Cardiology, and Neurology testing.</span>
+                <span>Dedicated <a href="radiology.html" class="text-link">Radiology</a>, <a href="cardiology.html" class="text-link">Non-Invasive Cardiology</a>, and <a href="neurology.html" class="text-link">Neurology</a> testing.</span>
               </div>
             </li>
             <li>
@@ -367,6 +367,98 @@
         </div>
       </div>
     </section>
+
+    <!-- 2b. CENTRE GALLERY (digital tour of the Sector 83 centre) -->
+    <section class="section clinic-gallery" id="centre-gallery">
+      <div class="container">
+        <div class="section-header gs-reveal">
+          <span class="section-tag">Inside Our Centre</span>
+          <h2 class="section-title">Take a Look Inside <span class="text-royal">God's Abode Sector 83</span></h2>
+          <p class="section-subtitle">
+            From our calm reception lounge to modern Radiology, Cardiology, and Neurology suites at Oodles Skywalk,
+            see where your tests happen before you visit.
+          </p>
+        </div>
+
+        <div class="gallery-grid">
+          <button type="button" class="gallery-item gs-reveal"
+            data-full="assets/about-clinic.jpg" data-title="Reception &amp; Patient Lounge"
+            data-caption="Calm, hygienic waiting &amp; check-in lounge at Oodles Skywalk, Sector 83.">
+            <img src="assets/about-clinic.jpg" alt="God's Abode Reception Lounge" loading="lazy" />
+            <span class="gallery-item__info">
+              <strong>Reception &amp; Patient Lounge</strong>
+              <small>Oodles Skywalk, Sector 83</small>
+            </span>
+          </button>
+
+          <button type="button" class="gallery-item gs-reveal"
+            data-full="assets/hero-clinic.jpg" data-title="Ultrasound &amp; FibroScan Suite"
+            data-caption="Radiation-free sonography, Doppler imaging, and non-invasive liver FibroScan suite.">
+            <img src="assets/hero-clinic.jpg" alt="Radiology and Ultrasound Suite" loading="lazy" />
+            <span class="gallery-item__info">
+              <strong>Ultrasound &amp; FibroScan Suite</strong>
+              <small>Radiology Wing</small>
+            </span>
+          </button>
+
+          <button type="button" class="gallery-item gs-reveal"
+            data-full="assets/xray-lab.jpg" data-title="Digital Radiography &amp; OPG Room"
+            data-caption="Low-dose Digital X-Rays, panoramic dental OPG, and clinical sample processing.">
+            <img src="assets/xray-lab.jpg" alt="Digital X-Ray and Processing Suite" loading="lazy" />
+            <span class="gallery-item__info">
+              <strong>Digital X-Ray &amp; Processing</strong>
+              <small>Radiology Wing</small>
+            </span>
+          </button>
+
+          <button type="button" class="gallery-item gs-reveal"
+            data-full="assets/diagnostic-suite.jpg" data-title="Non-Invasive Cardiology Suite"
+            data-caption="Dedicated space for ECG, 2D ECHO, Stress ECHO, TMT, Holter, ABP, and PFT.">
+            <img src="assets/diagnostic-suite.jpg" alt="Non-Invasive Cardiology Suite" loading="lazy" />
+            <span class="gallery-item__info">
+              <strong>Non-Invasive Cardiology Suite</strong>
+              <small>Cardiology Wing</small>
+            </span>
+          </button>
+
+          <button type="button" class="gallery-item gs-reveal"
+            data-full="assets/neurology-suite.jpg" data-title="Neurology Electrophysiology Room"
+            data-caption="Quiet diagnostic setup for NCV, EEG, EMG, and overnight Sleep Study assessments.">
+            <img src="assets/neurology-suite.jpg" alt="Neurology Diagnostic Suite" loading="lazy" />
+            <span class="gallery-item__info">
+              <strong>Neurology Diagnostic Room</strong>
+              <small>Neurology Wing</small>
+            </span>
+          </button>
+
+          <button type="button" class="gallery-item gs-reveal"
+            data-full="assets/home-collection.jpg" data-title="Doorstep Home Sample Collection"
+            data-caption="Sterile, barcoded home phlebotomy across Sector 83 &amp; New Gurugram with Medanta Labs.">
+            <img src="assets/home-collection.jpg" alt="Doorstep Home Sample Collection" loading="lazy" />
+            <span class="gallery-item__info">
+              <strong>Home Sample Collection</strong>
+              <small>Medanta Labs Desk</small>
+            </span>
+          </button>
+        </div>
+
+        <div class="centre-gallery__cta gs-reveal">
+          <a href="about.html#gallery" class="btn btn--outline-blue">View Full Centre Gallery &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Lightbox Modal -->
+    <div class="gallery-lightbox" id="galleryLightbox" hidden role="dialog" aria-modal="true" aria-label="Gallery preview">
+      <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close preview">&times;</button>
+      <div class="lightbox-dialog">
+        <img src="" alt="" id="lightboxImg" />
+        <div class="lightbox-caption">
+          <h3 id="lightboxTitle"></h3>
+          <p id="lightboxDesc"></p>
+        </div>
+      </div>
+    </div>
 
     <!-- 3. FULL-WIDTH HORIZONTAL DEPARTMENT CARDS (Radiology, Non-Invasive Cardiology, Neurology) -->
     <section class="section section--soft services" id="services">
@@ -559,6 +651,10 @@
               <div>
                 <strong>Trained Home Phlebotomy</strong>
                 <span>Barcoded collection with prompt digital report delivery</span>
+              </div>
+              <div class="preventive-points__wide">
+                <strong>Home Collection for Kids up to Age 3</strong>
+                <span>Gentle, child-friendly sample collection at home for infants &amp; toddlers</span>
               </div>
             </div>
             <div class="preventive-card__actions">
@@ -821,7 +917,7 @@
               </span>
               <div>
                 <strong>Hours</strong>
-                <span>Monday – Saturday: 9:00 AM – 5:00 PM</span>
+                <span>Monday – Sunday: 9:00 AM – 5:00 PM</span>
               </div>
             </div>
           </div>
@@ -934,7 +1030,7 @@
                 <polyline points="12 6 12 12 16 14" />
               </svg>
             </span>
-            <span>Mon – Sat &middot; 9:00 AM – 5:00 PM</span>
+            <span>Mon – Sun &middot; 9:00 AM – 5:00 PM</span>
           </div>
         </div>
 

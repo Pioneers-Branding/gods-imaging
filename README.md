@@ -39,7 +39,7 @@ Combining Ganesh Diagnostic's bright clinical trust palette with God's Abode's c
 
 ## 3. Homepage Section-by-Section Structure
 
-1. **Top Utility Bar & Sticky Glass Navbar:** Clinic address, hours (`Mon – Sat: 9:00 AM – 5:00 PM`), Medanta Labs badge, helpline `+91 93113 44414`, logo emblem, and the strict 4-link navigation (`Home`, `About`, `Services ▾`, `Contact`) + `Book Appointment` button.
+1. **Top Utility Bar & Sticky Glass Navbar:** Clinic address, hours (`Mon – Sun: 9:00 AM – 5:00 PM`), Medanta Labs badge, helpline `+91 93113 44414`, logo emblem, and the strict 4-link navigation (`Home`, `About`, `Services ▾`, `Contact`) + `Book Appointment` button.
 2. **Hero Banner (Medical Blue & White):** Medanta Labs trust pill, crisp `Plus Jakarta Sans` headline, instant diagnostic test search bar, primary CTAs, and framed suite image (`assets/hero-clinic.jpg`) with a single glassmorphic overlay card.
 3. **About Snapshot:** Reception lounge visual (`assets/about-clinic.jpg`), Medanta Labs coordination overview, and 3 clean metrics (`18+ Specialized Tests`, `3 Clinical Wings`, `Same Day Timely Reports`).
 4. **3 Signature Service Cards + Interactive Detail Drawer:** Cards for **Radiology**, **Non-Invasive Cardiology**, and **Neurology** paired with an expandable detail panel showing every test and instant `Book →` action.

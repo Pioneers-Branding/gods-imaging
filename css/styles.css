@@ -3716,3 +3716,32 @@ svg {
     scroll-behavior: auto !important;
   }
 }
+
+/* Homepage centre gallery */
+.centre-gallery__cta {
+  display: flex;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+.preventive-points .preventive-points__wide {
+  grid-column: 1 / -1;
+}
+
+/* In-text internal links */
+.text-link {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  transition: color 0.2s ease;
+}
+
+.text-link:hover,
+.text-link:focus-visible {
+  color: var(--aqua-blue);
+}
+
+a.jump-pill {
+  text-decoration: none;
+}
